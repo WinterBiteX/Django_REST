@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Product List</h1>
+<table>
+    <tr>
+        <th>Product Name</th>
+        <th>Category</th>
+        <th>Price</th>
+        <th>Description</th>
+        <th>Image</th>
+    </tr>
+    <tbody>
+        {% for i in products %}
+        <tr>
+            <td>{{i.title}}</td>
+            <td>{{i.category}}</td>
+            <td>{{i.price}}</td>
+            <td>{{i.description}}</td>
+            <td>
+                <img src="{{i.image}}" width="100px" height="100px">
+            </td>
+        </tr>
+        {% endfor %}
+
+    </tbody>
+</table>
+<style>
+    table{
+        width:100%;
+        border-collapse:collapse;
+    }
+    th,td{
+        border:solid 1px black;
+        padding:10px;
+    }
+    th{
+        font-size:20px;
+    }
+    h1{
+        text-align:center;
+    }
+</style>
+</body>
+</html>
